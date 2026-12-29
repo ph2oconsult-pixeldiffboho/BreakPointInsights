@@ -3,7 +3,8 @@
 Static site. No build step. Deployed on Vercel from this repository.
 
 ## Structure
-- `index.html` — homepage
+- `index.html` — homepage (styles in `assets/home-4.css`)
+- `services.html`, `experience.html`, `products.html`, `method.html`, `about.html` — detail pages
 - `peter-hillis.html`, `brendan-gladman.html` — partner biographies
 - `insights/` — Insights archive (`insights/index.html`) and articles (`insights/<slug>.html`, served at `/insights/<slug>`)
 - `assets/` — Open Graph share images, favicon

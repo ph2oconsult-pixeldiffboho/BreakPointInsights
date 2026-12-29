@@ -2,6 +2,12 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 4.0.0 · 29 Dec 2026
+Short and bold.
+- Homepage rebuilt as one message per screen (`assets/home-4.css`); the opening sequence follows the breakpoint curve as the visitor scrolls. Copy cut from about 2,750 words to about 340.
+- Previous homepage sections moved to their own pages: /services, /experience, /products, /method and /about.
+- Earlier versions kept as branches: saved-1.13.3-original, saved-2.0.5-first-redesign, saved-3.0.0-whole-site.
+
 ## 3.0.0 · 29 Dec 2026
 Whole-site redesign.
 - Shared design layer, `assets/site-3.css`, on every page: dark navigation and footer, larger type, wider layout.
