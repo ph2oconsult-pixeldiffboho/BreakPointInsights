@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="1.14.0">
+<meta name="version" content="1.15.0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BreakPoint Capacity | Engagements | BreakPoint Insight</title>
 <meta name="description" content="Process capability assessment for water and wastewater treatment: the five capacities, the operating envelope, a six-stage method and three ways to engage.">
@@ -27,7 +27,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#F7F8F5; --mist:#E9EFEC; --ink:#102131; --navy:#091923; --ink-2:#46545D; --mute:#6B7780;
+    --paper:#F7F8F5; --mist:#E9EFEC; --ink:#102131; --navy:#091923; --ink-2:#46545D; --mute:#5F6C75;
     --teal:#236B70; --teal-2:#174D52; --amber:#D18A1B; --line:#D5DDDA;
     --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
     --body:"Inter","Helvetica Neue",Arial,sans-serif;
@@ -38,6 +38,8 @@
   :root{--t-press:80ms;--t-fast:150ms;--t-base:200ms;--ease-out:cubic-bezier(.2,.8,.2,1)}
   body{overflow-x:clip}
   [id]{scroll-margin-top:84px}
+  section[id]{scroll-margin-top:64px}
+  h2+.measure{margin-top:20px}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   h1,h2,h3{margin:0;font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.08}
@@ -227,10 +229,11 @@
   .art .body li{margin-bottom:.5em}
   .art .body li::marker{color:var(--amber)}
   .art .body strong{color:var(--ink);font-weight:600}
-  .pull{margin:2.2em 0;padding:8px 0 8px 24px;border-left:3px solid var(--amber);font-family:var(--display);font-size:clamp(22px,2.4vw,28px);font-weight:500;letter-spacing:-.02em;line-height:1.25;color:var(--ink)}
+  .pull{margin:2.2em 0;padding:8px 0 8px 24px;border-left:3px solid var(--amber);font-family:var(--display);font-size:clamp(22px,2.4vw,28px);font-weight:500;letter-spacing:-.02em;line-height:1.3;color:var(--ink)}
   .fig{margin:2.4em 0;padding:24px;background:var(--mist);border-radius:8px}
   .fig svg{width:100%;height:auto}
   .fig figcaption{font-size:14px;color:var(--mute);margin-top:12px}
+  .classes.light .a{border-color:#8F5A08;color:#8F5A08}
   .classes.light .cls{color:var(--ink-2)}
   .classes.light .m{background:var(--navy);color:#fff}.classes.light .l{border-color:var(--teal);color:var(--teal)}.classes.light .i{border-color:var(--ink-2);color:var(--ink-2)}.classes.light .h{background:var(--mist);color:var(--ink-2)}
   .endnote{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--mute);max-width:66ch}
@@ -252,7 +255,7 @@
   @media(max-width:760px){.cap{grid-template-columns:1fr;gap:6px}}
   .stages{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
   .stg{padding:22px 0;border-top:1px solid var(--line)}
-  .stg .n{font-family:var(--display);font-size:14px;font-weight:700;color:var(--amber)}
+  .stg .n{font-family:var(--display);font-size:14px;font-weight:700;color:#8F5A08}
   .stg h3{font-family:var(--display);font-size:20px;margin:6px 0 8px}
   .stg p{font-size:15.5px;color:var(--ink-2);margin:0 0 8px}
   .stg .out{font-size:14px;color:var(--ink)}
@@ -262,6 +265,7 @@
   .tier{padding-top:18px;border-top:2px solid var(--teal)}
   .tier h3{font-family:var(--display);font-size:22px;margin-bottom:4px}
   .tier .who{font-size:14px;color:var(--teal);font-weight:500;margin-bottom:12px}
+  .dark .tier .who{color:#7FC3CD}
   .tier p{font-size:15.5px;color:var(--ink-2)}
   .tier ul{padding-left:18px;font-size:15px;color:var(--ink-2);margin:0}
   .tier li{margin-bottom:5px}.tier li::marker{color:var(--amber)}
@@ -337,7 +341,7 @@
     <div><h3 style="font-family:var(--display);font-size:24px;margin-bottom:12px">Capacity is an envelope, not a number.</h3><p style="color:var(--ink-2)">A plant has a region, in the space of flow and influent condition, within which it can reliably meet its obligations. Different constraints govern different edges, and each edge is known to a different standard. Drawing that envelope is the real capacity study.</p></div>
     <svg viewBox="0 0 560 330" role="img" aria-label="Operating envelope: flow against influent load, with the constraint governing each edge and the evidence class of each edge">
         <defs>
-          <style>.ax{font-family:Inter,sans-serif;font-size:12px;fill:#6B7780}.lb{font-family:Inter,sans-serif;font-size:12.5px;fill:#46545D}.bd{font-family:"Bricolage Grotesque",sans-serif;font-size:10.5px;font-weight:700}</style>
+          <style>.ax{font-family:Inter,sans-serif;font-size:12px;fill:#5F6C75}.lb{font-family:Inter,sans-serif;font-size:12.5px;fill:#46545D}.bd{font-family:"Bricolage Grotesque",sans-serif;font-size:10.5px;font-weight:700}</style>
         </defs>
         <line x1="60" y1="270" x2="530" y2="270" stroke="#102131" stroke-width="1.2"/>
         <line x1="60" y1="270" x2="60" y2="30" stroke="#102131" stroke-width="1.2"/>
@@ -355,7 +359,7 @@
         <text x="130" y="108" class="lb">solids and residuals constraint</text>
         <text x="300" y="148" class="lb">chemistry and contact time</text>
         <text x="396" y="226" class="lb">hydraulic constraint</text>
-        <text x="396" y="262" class="lb" style="fill:#6B7780">operational limit</text>
+        <text x="396" y="262" class="lb" style="fill:#5F6C75">operational limit</text>
         <g class="bd"><rect x="112" y="112" width="18" height="16" rx="3" fill="#102131"/><text x="121" y="124" text-anchor="middle" fill="#fff">M</text></g>
         <g class="bd"><rect x="262" y="128" width="20" height="16" rx="3" fill="#3C4A55"/><text x="272" y="140" text-anchor="middle" fill="#fff">Mo</text></g>
         <g class="bd"><rect x="352" y="196" width="18" height="16" rx="3" fill="#236B70"/><text x="361" y="208" text-anchor="middle" fill="#fff">C</text></g>
@@ -427,7 +431,7 @@
     <span>BreakPoint Insight · Independent water science, engineering and decision intelligence. Australian engagements are delivered through <a href="https://www.linkedin.com/company/ph2o-consulting/" target="_blank" rel="noopener">pH2O Consulting</a>; UK engagements through Scienqua.</span>
     <span>WaterPoint, AquaPoint, BioPoint and PurePoint are BreakPoint products. <a href="https://www.linkedin.com/company/breakpoint-insight/" target="_blank" rel="noopener">LinkedIn</a> · <a href="/privacy">Privacy</a></span>
   </div>
-  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.14.0 · 29 Dec 2026</span></div>
+  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.15.0 · 29 Dec 2026</span></div>
 </footer>
 <script>
 (function(){var b=document.getElementById('menu-btn'),m=document.getElementById('mobile-menu');if(!b||!m)return;

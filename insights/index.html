@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="1.14.0">
+<meta name="version" content="1.15.0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Insights | BreakPoint Insight</title>
 <meta name="description" content="Technical pieces on the questions that recur in high-consequence water decisions: evidence, capacity, assumptions, engineering reality and mechanism.">
@@ -27,7 +27,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#F7F8F5; --mist:#E9EFEC; --ink:#102131; --navy:#091923; --ink-2:#46545D; --mute:#6B7780;
+    --paper:#F7F8F5; --mist:#E9EFEC; --ink:#102131; --navy:#091923; --ink-2:#46545D; --mute:#5F6C75;
     --teal:#236B70; --teal-2:#174D52; --amber:#D18A1B; --line:#D5DDDA;
     --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
     --body:"Inter","Helvetica Neue",Arial,sans-serif;
@@ -38,6 +38,8 @@
   :root{--t-press:80ms;--t-fast:150ms;--t-base:200ms;--ease-out:cubic-bezier(.2,.8,.2,1)}
   body{overflow-x:clip}
   [id]{scroll-margin-top:84px}
+  section[id]{scroll-margin-top:64px}
+  h2+.measure{margin-top:20px}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   h1,h2,h3{margin:0;font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.08}
@@ -181,7 +183,7 @@
   /* INSIGHTS */
   .insights{margin-top:48px;border-top:1px solid var(--ink)}
   .ins{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;padding:22px 0;border-bottom:1px solid var(--line)}
-  .ins h3{font-family:var(--display);font-size:22px;font-weight:500}
+  .ins h2{max-width:none;letter-spacing:-.01em;font-family:var(--display);font-size:22px;font-weight:500}
   .ins p{font-size:15px;color:var(--ink-2);margin:0}
   .ins .soon{font-size:13px;color:var(--mute);font-weight:500;display:inline-block;padding:8px 8px 8px 0;min-height:24px}
   @media(max-width:760px){.ins{grid-template-columns:1fr;gap:6px}}
@@ -286,11 +288,11 @@
     <p class="measure">Technical pieces on the questions that recur in high-consequence water decisions. Read in order and they form one argument: what do we actually know, what can the asset actually do, which uncertainty can change the decision, when does correct analysis fail to describe the plant, and what does the operational evidence mean.</p>
   </div>
   <div class="insights">
-      <div class="ins"><h3><a href="/insights/not-demonstrated" style="text-decoration:none">Not demonstrated is not the same as adequate</a></h3><div><p>How an unassessed gap becomes a confirmed finding over three documents, and the one evidence rule that stops it.</p><span class="soon">Evidence integrity · Peter Hillis</span></div></div>
-      <div class="ins"><h3><a href="/insights/demonstrated-capacity" style="text-decoration:none">What "demonstrated capacity" actually means</a></h3><div><p>Nominal, theoretical, demonstrated, constrained, resilient: five numbers that are routinely confused, and why capacity is an envelope.</p><span class="soon">Asset capability · Peter Hillis</span></div></div>
-      <div class="ins"><h3><a href="/insights/load-bearing-assumption" style="text-decoration:none">The load-bearing assumption</a></h3><div><p>Most assumptions cannot change a decision. A few can. Finding them is the most valuable thing a reviewer does.</p><span class="soon">Decision robustness · Peter Hillis</span></div></div>
-      <div class="ins"><h3><a href="/insights/correct-mass-balance" style="text-decoration:none">When a correct mass balance gives the wrong engineering answer</a></h3><div><p>A wrong mass balance gets caught. A correct one gets built. Five ways a correct balance misleads.</p><span class="soon">Engineering reality · Brendan Gladman and Peter Hillis</span></div></div>
-      <div class="ins"><h3><a href="/insights/pattern-to-mechanism" style="text-decoration:none">From pattern to mechanism</a></h3><div><p>Data science exposes patterns. Process science asks whether a pattern has a physically credible mechanism.</p><span class="soon">Data interpretation · Brendan Gladman and Peter Hillis</span></div></div>
+      <div class="ins"><h2><a href="/insights/not-demonstrated" style="text-decoration:none">Not demonstrated is not the same as adequate</a></h2><div><p>How an unassessed gap becomes a confirmed finding over three documents, and the one evidence rule that stops it.</p><span class="soon">Evidence integrity · Peter Hillis</span></div></div>
+      <div class="ins"><h2><a href="/insights/demonstrated-capacity" style="text-decoration:none">What "demonstrated capacity" actually means</a></h2><div><p>Nominal, theoretical, demonstrated, constrained, resilient: five numbers that are routinely confused, and why capacity is an envelope.</p><span class="soon">Asset capability · Peter Hillis</span></div></div>
+      <div class="ins"><h2><a href="/insights/load-bearing-assumption" style="text-decoration:none">The load-bearing assumption</a></h2><div><p>Most assumptions cannot change a decision. A few can. Finding them is the most valuable thing a reviewer does.</p><span class="soon">Decision robustness · Peter Hillis</span></div></div>
+      <div class="ins"><h2><a href="/insights/correct-mass-balance" style="text-decoration:none">When a correct mass balance gives the wrong engineering answer</a></h2><div><p>A wrong mass balance gets caught. A correct one gets built. Five ways a correct balance misleads.</p><span class="soon">Engineering reality · Brendan Gladman and Peter Hillis</span></div></div>
+      <div class="ins"><h2><a href="/insights/pattern-to-mechanism" style="text-decoration:none">From pattern to mechanism</a></h2><div><p>Data science exposes patterns. Process science asks whether a pattern has a physically credible mechanism.</p><span class="soon">Data interpretation · Brendan Gladman and Peter Hillis</span></div></div>
   </div>
 </div></section>
 </main>
@@ -299,7 +301,7 @@
     <span>BreakPoint Insight · Independent water science, engineering and decision intelligence. Australian engagements are delivered through <a href="https://www.linkedin.com/company/ph2o-consulting/" target="_blank" rel="noopener">pH2O Consulting</a>; UK engagements through Scienqua.</span>
     <span>WaterPoint, AquaPoint, BioPoint and PurePoint are BreakPoint products. <a href="https://www.linkedin.com/company/breakpoint-insight/" target="_blank" rel="noopener">LinkedIn</a> · <a href="/privacy">Privacy</a></span>
   </div>
-  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.14.0 · 29 Dec 2026</span></div>
+  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.15.0 · 29 Dec 2026</span></div>
 </footer>
 <script>
 (function(){var b=document.getElementById('menu-btn'),m=document.getElementById('mobile-menu');if(!b||!m)return;

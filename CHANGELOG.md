@@ -2,6 +2,16 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 1.15.0 · 29 Dec 2026
+Impeccable audit pass.
+- Contrast: muted text darkened (#6B7780 to #5F6C75) on every page; amber and teal text on the Capacity and quantified-risk pages now meets WCAG AA.
+- Fixed: a chart style leaked across the homepage, rendering the hero label "the breakpoint" near-white and delaying the "Adaptive dose" legend.
+- Fixed: anchor links left a strip of the previous section under the nav on desktop (introduced in 1.14.0).
+- Column text no longer touches its divider lines; headings no longer butt against the paragraph below.
+- ModelPoint chart: "Target 10" label moved clear of the lines; text alternative corrected to match the bars.
+- Form errors scroll into view; nav highlight clears outside its sections.
+- Heading levels on the Insights and Case Studies indexes no longer skip from h1 to h3.
+
 ## 1.14.0 · 29 Dec 2026
 - Fixed: About section overflowed the viewport on phones (horizontal scroll across the whole page). The partners diagram now stacks below 600px.
 - Anchored sections no longer land under the sticky nav (`scroll-margin-top` on every page).

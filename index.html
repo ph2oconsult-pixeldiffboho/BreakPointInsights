@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="1.14.0">
+<meta name="version" content="1.15.0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BreakPoint Insight | Independent Water Science and Engineering</title>
 <meta name="description" content="Independent water science, engineering, technical assurance and decision intelligence for difficult, high-consequence infrastructure decisions.">
@@ -27,7 +27,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#F7F8F5; --mist:#E9EFEC; --ink:#102131; --navy:#091923; --ink-2:#46545D; --mute:#6B7780;
+    --paper:#F7F8F5; --mist:#E9EFEC; --ink:#102131; --navy:#091923; --ink-2:#46545D; --mute:#5F6C75;
     --teal:#236B70; --teal-2:#174D52; --amber:#D18A1B; --line:#D5DDDA;
     --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
     --body:"Inter","Helvetica Neue",Arial,sans-serif;
@@ -38,6 +38,8 @@
   :root{--t-press:80ms;--t-fast:150ms;--t-base:200ms;--ease-out:cubic-bezier(.2,.8,.2,1)}
   body{overflow-x:clip}
   [id]{scroll-margin-top:84px}
+  section[id]{scroll-margin-top:64px}
+  h2+.measure{margin-top:20px}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   h1,h2,h3{margin:0;font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.08}
@@ -162,6 +164,9 @@
   .cls .i{border:1.5px dotted #B9C5C2;color:#B9C5C2}
   .cls .a{border:1.5px solid var(--amber);color:var(--amber)}
   .cls .h{background:rgba(255,255,255,.12);color:#B9C5C2}
+  @media(min-width:861px){.promise+.promise{padding-left:28px}}
+  @media(min-width:901px){.step+.step{padding-left:20px}}
+  @media(min-width:921px){.prod+.prod{padding-left:28px}}
   /* EXPERIENCE */
   .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:48px}
   .case{padding-top:20px;border-top:1px solid var(--ink)}
@@ -337,7 +342,7 @@
     <g stroke="#D5DDDA" stroke-width="1"><line x1="0" y1="640" x2="1400" y2="640"/><line x1="0" y1="520" x2="1400" y2="520"/><line x1="0" y1="400" x2="1400" y2="400"/><line x1="0" y1="280" x2="1400" y2="280"/><line x1="0" y1="160" x2="1400" y2="160"/></g>
     <path class="draw" d="M 0 560 C 220 420, 420 330, 620 380 C 760 420, 820 560, 900 600 C 960 630, 1000 600, 1060 500 C 1160 330, 1280 180, 1400 90" fill="none" stroke="url(#fade)" stroke-width="3.5" stroke-linecap="round"/>
     <g class="pt"><circle cx="905" cy="602" r="22" fill="#D18A1B" opacity=".18"/><circle cx="905" cy="602" r="7" fill="#D18A1B"/></g>
-    <g class="lbl" font-family="Inter, sans-serif" font-size="14" fill="#6B7780"><line x1="905" y1="602" x2="905" y2="664" stroke="#D18A1B" stroke-width="1.2" stroke-dasharray="3 3"/><text x="905" y="686" text-anchor="middle">the breakpoint</text></g>
+    <g class="lbl" font-family="Inter, sans-serif" font-size="14" fill="#5F6C75"><line x1="905" y1="602" x2="905" y2="664" stroke="#D18A1B" stroke-width="1.2" stroke-dasharray="3 3"/><text x="905" y="686" text-anchor="middle">the breakpoint</text></g>
   </svg>
   <div class="wrap">
     <h1>When the answer matters and conventional analysis isn't enough.</h1>
@@ -448,7 +453,7 @@
       </div>
       <svg viewBox="0 0 560 330" role="img" aria-label="Operating envelope: flow against influent load, with the constraint governing each edge and the evidence class of each edge">
         <defs>
-          <style>.ax{font-family:Inter,sans-serif;font-size:12px;fill:#6B7780}.lb{font-family:Inter,sans-serif;font-size:12.5px;fill:#46545D}.bd{font-family:"Bricolage Grotesque",sans-serif;font-size:10.5px;font-weight:700}</style>
+          <style>.ax{font-family:Inter,sans-serif;font-size:12px;fill:#5F6C75}.lb{font-family:Inter,sans-serif;font-size:12.5px;fill:#46545D}.bd{font-family:"Bricolage Grotesque",sans-serif;font-size:10.5px;font-weight:700}</style>
         </defs>
         <line x1="60" y1="270" x2="530" y2="270" stroke="#102131" stroke-width="1.2"/>
         <line x1="60" y1="270" x2="60" y2="30" stroke="#102131" stroke-width="1.2"/>
@@ -466,7 +471,7 @@
         <text x="130" y="108" class="lb">solids and residuals constraint</text>
         <text x="300" y="148" class="lb">chemistry and contact time</text>
         <text x="396" y="226" class="lb">hydraulic constraint</text>
-        <text x="396" y="262" class="lb" style="fill:#6B7780">operational limit</text>
+        <text x="396" y="262" class="lb" style="fill:#5F6C75">operational limit</text>
         <g class="bd"><rect x="112" y="112" width="18" height="16" rx="3" fill="#102131"/><text x="121" y="124" text-anchor="middle" fill="#fff">M</text></g>
         <g class="bd"><rect x="262" y="128" width="20" height="16" rx="3" fill="#3C4A55"/><text x="272" y="140" text-anchor="middle" fill="#fff">Mo</text></g>
         <g class="bd"><rect x="352" y="196" width="18" height="16" rx="3" fill="#236B70"/><text x="361" y="208" text-anchor="middle" fill="#fff">C</text></g>
@@ -644,8 +649,8 @@
         <span class="status">Built, pre-release</span>
       </div>
       <div class="twin-fig">
-        <svg viewBox="0 0 560 460" role="img" aria-label="Illustrative PAC dosing case over one week: adaptive dose halves the fixed dose on most days while filtered-water geosmin stays at or below the 10 nanogram per litre target">
-          <defs><style>.axis{font-family:Inter,sans-serif;fill:#fff;font-weight:700}.lbl{font-family:Inter,sans-serif;fill:#fff;font-weight:700}</style></defs>
+        <svg viewBox="0 0 560 460" role="img" aria-label="Illustrative PAC dosing case over one week: adaptive dose is below the 100 milligram per litre fixed dose on four of seven days while filtered-water geosmin stays at or below the 10 nanogram per litre target">
+          <defs><style>.axis{font-family:Inter,sans-serif;fill:#fff;font-weight:700}</style></defs>
 
           <!-- Chart 1: PAC dose bars -->
           <text x="60" y="22" class="axis" font-size="13.5">PAC dose, mg/L</text>
@@ -672,7 +677,7 @@
             <rect x="60" y="176" width="14" height="14" fill="none" stroke="#8FA0A9" stroke-width="1.5" stroke-dasharray="2 2"/>
             <text x="80" y="187" class="axis" font-size="13">Fixed dose (100 mg/L)</text>
             <rect x="270" y="176" width="14" height="14" fill="#D18A1B"/>
-            <text x="290" y="187" class="lbl" font-size="13">Adaptive dose</text>
+            <text x="290" y="187" class="axis" font-size="13">Adaptive dose</text>
           </g>
 
           <!-- Chart 2: geosmin outcome -->
@@ -687,7 +692,7 @@
           <line x1="60" y1="256" x2="520" y2="256" stroke="#3C4A55" stroke-width="1" stroke-dasharray="1 4"/>
           <line x1="60" y1="360" x2="520" y2="360" stroke="#3C4A55" stroke-width="1" stroke-dasharray="1 4"/>
           <line x1="60" y1="308" x2="520" y2="308" stroke="#E24C4C" stroke-width="2" stroke-dasharray="1 5" stroke-linecap="round"/>
-          <text x="440" y="300" fill="#FF7A7A" font-family="Inter, sans-serif" font-size="13" font-weight="700">Target 10</text>
+          <text x="66" y="300" fill="#FF7A7A" font-family="Inter, sans-serif" font-size="13" font-weight="700">Target 10</text>
           <polyline points="60,352 116,348 172,308 228,257 284,253 340,257 396,257 452,284 480,308" fill="none" stroke="#8FA0A9" stroke-width="2" stroke-dasharray="6 4"/>
           <polyline points="60,352 116,350 172,342 228,318 284,352 340,358 396,358 452,342 480,318" fill="none" stroke="#5FD4E8" stroke-width="3.2"/>
           <circle cx="480" cy="318" r="4.5" fill="#5FD4E8"/>
@@ -839,7 +844,7 @@
     <span>BreakPoint Insight · Independent water science, engineering and decision intelligence. Australian engagements are delivered through <a href="https://www.linkedin.com/company/ph2o-consulting/" target="_blank" rel="noopener">pH2O Consulting</a>; UK engagements through Scienqua.</span>
     <span>WaterPoint, AquaPoint, BioPoint and PurePoint are BreakPoint products. <a href="https://www.linkedin.com/company/breakpoint-insight/" target="_blank" rel="noopener">LinkedIn</a> · <a href="/privacy">Privacy</a></span>
   </div>
-  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.14.0 · 29 Dec 2026</span></div>
+  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.15.0 · 29 Dec 2026</span></div>
 </footer>
 
 <script>
@@ -856,7 +861,7 @@
     fetch(f.action,{method:'POST',body:data,headers:{'Accept':'application/json'}})
       .then(function(r){return r.json();})
       .then(function(j){ if(j.success){ fields.style.display='none'; ok.style.display='block'; ok.setAttribute('tabindex','-1'); ok.focus({preventScroll:true}); ok.scrollIntoView({block:'nearest'}); } else { throw new Error(j.message||'send failed'); } })
-      .catch(function(){ err.style.display='block'; err.focus({preventScroll:true}); btn.removeAttribute('aria-busy'); btn.classList.remove('is-busy'); btn.style.minWidth=''; btn.textContent='Send enquiry'; });
+      .catch(function(){ err.style.display='block'; err.focus({preventScroll:true}); err.scrollIntoView({block:'center'}); btn.removeAttribute('aria-busy'); btn.classList.remove('is-busy'); btn.style.minWidth=''; btn.textContent='Send enquiry'; });
   });
 })();
 (function(){
@@ -880,7 +885,7 @@
     links.forEach(function(a){ a.removeAttribute('aria-current'); });
     if(current&&map[current]) map[current].setAttribute('aria-current','true');
   },{rootMargin:'-40% 0px -55% 0px',threshold:0});
-  Object.keys(map).forEach(function(id){ io.observe(document.getElementById(id)); });
+  document.querySelectorAll('main section,header.hero').forEach(function(el){ io.observe(el); });
 })();
 (function(){var b=document.getElementById('menu-btn'),m=document.getElementById('mobile-menu');if(!b||!m)return;
 b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));b.setAttribute('aria-label',o?'Open menu':'Close menu');if(o){m.setAttribute('hidden','')}else{m.removeAttribute('hidden')}});

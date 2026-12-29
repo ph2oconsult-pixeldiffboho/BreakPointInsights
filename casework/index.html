@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="1.14.0">
+<meta name="version" content="1.15.0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Case Studies | BreakPoint Insight</title>
 <meta name="description" content="Case studies of BreakPoint reasoning applied to real water infrastructure problems, with the evidence behind each finding stated.">
@@ -27,7 +27,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#F7F8F5; --mist:#E9EFEC; --ink:#102131; --navy:#091923; --ink-2:#46545D; --mute:#6B7780;
+    --paper:#F7F8F5; --mist:#E9EFEC; --ink:#102131; --navy:#091923; --ink-2:#46545D; --mute:#5F6C75;
     --teal:#236B70; --teal-2:#174D52; --amber:#D18A1B; --line:#D5DDDA;
     --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
     --body:"Inter","Helvetica Neue",Arial,sans-serif;
@@ -38,6 +38,8 @@
   :root{--t-press:80ms;--t-fast:150ms;--t-base:200ms;--ease-out:cubic-bezier(.2,.8,.2,1)}
   body{overflow-x:clip}
   [id]{scroll-margin-top:84px}
+  section[id]{scroll-margin-top:64px}
+  h2+.measure{margin-top:20px}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   h1,h2,h3{margin:0;font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.08}
@@ -181,7 +183,7 @@
   /* INSIGHTS */
   .insights{margin-top:48px;border-top:1px solid var(--ink)}
   .ins{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;padding:22px 0;border-bottom:1px solid var(--line)}
-  .ins h3{font-family:var(--display);font-size:22px;font-weight:500}
+  .ins h2{max-width:none;letter-spacing:-.01em;font-family:var(--display);font-size:22px;font-weight:500}
   .ins p{font-size:15px;color:var(--ink-2);margin:0}
   .ins .soon{font-size:13px;color:var(--mute);font-weight:500;display:inline-block;padding:8px 8px 8px 0;min-height:24px}
   @media(max-width:760px){.ins{grid-template-columns:1fr;gap:6px}}
@@ -192,9 +194,9 @@
   .study-card .stat-panel b{display:block;font-family:var(--display);font-size:26px;font-weight:600;color:var(--ink);line-height:1.2;letter-spacing:-.01em}
   .study-card .stat-panel span{display:block;font-size:12.5px;color:var(--mute);margin-top:10px;line-height:1.45}
   .study-card .content-panel{padding:28px 32px}
-  .study-card h3{font-size:26px;font-weight:500;letter-spacing:-.02em;margin-bottom:10px}
-  .study-card h3 a{text-decoration:none;color:var(--ink)}
-  .study-card h3 a:hover{color:var(--teal)}
+  .study-card h2{max-width:none;font-size:26px;font-weight:500;letter-spacing:-.02em;margin-bottom:10px}
+  .study-card h2 a{text-decoration:none;color:var(--ink)}
+  .study-card h2 a:hover{color:var(--teal)}
   .study-card p{font-size:15.5px;color:var(--ink-2);margin:0 0 16px}
   .study-card .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
   .study-card .tags span{font-size:12.5px;padding:4px 9px;border:1px solid var(--line);border-radius:4px;color:var(--teal);font-weight:500}
@@ -306,7 +308,7 @@
     <article class="study-card">
       <div class="stat-panel"><b>24h &rarr; 40h</b><span>Reconstructed residence time, from flow records rather than the nominal design flow</span></div>
       <div class="content-panel">
-        <h3><a href="/casework/pipeline-is-the-reactor">The pipeline is the reactor</a></h3>
+        <h2><a href="/casework/pipeline-is-the-reactor">The pipeline is the reactor</a></h2>
         <p>A chloramine residual investigation commissioned as a mixing study. The evidence pointed to residence time, decay chemistry, the controller and the analyser instead.</p>
         <div class="tags"><span>Diagnostic</span><span>Decision Intelligence</span></div>
         <div class="by">Peter Hillis, previous role</div>
@@ -316,7 +318,7 @@
     <article class="study-card">
       <div class="stat-panel"><b>21.2% &rarr; 7.6%</b><span>Annual conserve-water notice risk, before and after the selected option</span></div>
       <div class="content-panel">
-        <h3><a href="/casework/quantified-risk-defensible-investment">Quantified risk, defensible investment</a></h3>
+        <h2><a href="/casework/quantified-risk-defensible-investment">Quantified risk, defensible investment</a></h2>
         <p>A daily supply-demand model that turned a capacity decision into a risk curve, sizing a pretreatment upgrade against an agreed service-risk target.</p>
         <div class="tags"><span>Capacity</span><span>Evidence</span></div>
         <div class="by">Peter Hillis, previous role</div>
@@ -331,7 +333,7 @@
     <span>BreakPoint Insight · Independent water science, engineering and decision intelligence. Australian engagements are delivered through <a href="https://www.linkedin.com/company/ph2o-consulting/" target="_blank" rel="noopener">pH2O Consulting</a>; UK engagements through Scienqua.</span>
     <span>WaterPoint, AquaPoint, BioPoint and PurePoint are BreakPoint products. <a href="https://www.linkedin.com/company/breakpoint-insight/" target="_blank" rel="noopener">LinkedIn</a> · <a href="/privacy">Privacy</a></span>
   </div>
-  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.14.0 · 29 Dec 2026</span></div>
+  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.15.0 · 29 Dec 2026</span></div>
 </footer>
 <script>
 (function(){var b=document.getElementById('menu-btn'),m=document.getElementById('mobile-menu');if(!b||!m)return;

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="1.14.0">
+<meta name="version" content="1.15.0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quantified risk, defensible investment | Case Studies | BreakPoint Insight</title>
 <meta name="description" content="A daily supply-demand model linking raw-water quality, plant production, demand and storage, used to size and stage a pretreatment upgrade against an agreed service-risk target.">
@@ -27,7 +27,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#F7F8F5; --mist:#E9EFEC; --ink:#102131; --navy:#091923; --ink-2:#46545D; --mute:#6B7780;
+    --paper:#F7F8F5; --mist:#E9EFEC; --ink:#102131; --navy:#091923; --ink-2:#46545D; --mute:#5F6C75;
     --teal:#236B70; --teal-2:#174D52; --amber:#D18A1B; --line:#D5DDDA;
     --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
     --body:"Inter","Helvetica Neue",Arial,sans-serif;
@@ -38,6 +38,8 @@
   :root{--t-press:80ms;--t-fast:150ms;--t-base:200ms;--ease-out:cubic-bezier(.2,.8,.2,1)}
   body{overflow-x:clip}
   [id]{scroll-margin-top:84px}
+  section[id]{scroll-margin-top:64px}
+  h2+.measure{margin-top:20px}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   h1,h2,h3{margin:0;font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.08}
@@ -227,10 +229,11 @@
   .art .body li{margin-bottom:.5em}
   .art .body li::marker{color:var(--amber)}
   .art .body strong{color:var(--ink);font-weight:600}
-  .pull{margin:2.2em 0;padding:8px 0 8px 24px;border-left:3px solid var(--amber);font-family:var(--display);font-size:clamp(22px,2.4vw,28px);font-weight:500;letter-spacing:-.02em;line-height:1.25;color:var(--ink)}
+  .pull{margin:2.2em 0;padding:8px 0 8px 24px;border-left:3px solid var(--amber);font-family:var(--display);font-size:clamp(22px,2.4vw,28px);font-weight:500;letter-spacing:-.02em;line-height:1.3;color:var(--ink)}
   .fig{margin:2.4em 0;padding:24px;background:var(--mist);border-radius:8px}
   .fig svg{width:100%;height:auto}
   .fig figcaption{font-size:14px;color:var(--mute);margin-top:12px}
+  .classes.light .a{border-color:#8F5A08;color:#8F5A08}
   .classes.light .cls{color:var(--ink-2)}
   .classes.light .m{background:var(--navy);color:#fff}.classes.light .l{border-color:var(--teal);color:var(--teal)}.classes.light .i{border-color:var(--ink-2);color:var(--ink-2)}.classes.light .h{background:var(--mist);color:var(--ink-2)}
   .endnote{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--mute);max-width:66ch}
@@ -314,7 +317,7 @@
   <p>The alternative is to combine daily operating records with future demand and raw-water scenarios, and carry probability, duration and timing through every stage rather than collapsing it into a single design point.</p>
   </div>
   <figure class="chain-fig"><svg viewBox="0 0 900 220" role="img" aria-label="Four inputs, raw-water quality, plant production, seasonal demand and storage response, combined daily and carried through to a service-risk output of probability, duration and severity">
-          <defs><style>.cf-t{font-family:Inter,sans-serif;font-size:13px;font-weight:600;fill:#102131}.cf-s{font-family:Inter,sans-serif;font-size:11.5px;fill:#46545D}.cf-tw{font-family:Inter,sans-serif;font-size:13px;font-weight:600;fill:#fff}.cf-sw{font-family:Inter,sans-serif;font-size:11.5px;fill:#C9D3D0}</style></defs>
+          <defs><style>.cf-t{font-family:Inter,sans-serif;font-size:13px;font-weight:600;fill:#102131}.cf-s{font-family:Inter,sans-serif;font-size:12px;fill:#46545D}.cf-tw{font-family:Inter,sans-serif;font-size:13px;font-weight:600;fill:#fff}.cf-sw{font-family:Inter,sans-serif;font-size:12px;fill:#C9D3D0}</style></defs>
           <g>
             <rect x="10" y="60" width="150" height="90" rx="8" fill="#fff" stroke="#D5DDDA" stroke-width="1.5"/>
             <text x="85" y="95" text-anchor="middle" class="cf-t">Raw-water</text>
@@ -382,7 +385,7 @@
           <line x1="60" y1="102" x2="520" y2="102" stroke="#D5DDDA" stroke-width="1" stroke-dasharray="1 4"/>
           <line x1="60" y1="222" x2="520" y2="222" stroke="#D5DDDA" stroke-width="1" stroke-dasharray="1 4"/>
           <line x1="60" y1="162" x2="520" y2="162" stroke="#D18A1B" stroke-width="1.6" stroke-dasharray="4 3"/>
-          <text x="524" y="166" fill="#D18A1B" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">Target 10%</text>
+          <text x="524" y="166" fill="#8F5A08" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">Target 10%</text>
           <!-- risk curve: x 0,20,30,40,50,60,70,80,90,100 -> plot x px 60..520; y 21.2,19,17.4,14.6,7.6,2.3,0.1,0,0,0 -->
           <polyline points="60,157 168,169 204,180 240,205 276,249 312,269 348,277 384,278 456,278 520,278" fill="none" stroke="#236B70" stroke-width="3" stroke-linecap="round"/>
           <circle cx="276" cy="249" r="6" fill="#D18A1B"/>
@@ -420,7 +423,7 @@
     <span>BreakPoint Insight · Independent water science, engineering and decision intelligence. Australian engagements are delivered through <a href="https://www.linkedin.com/company/ph2o-consulting/" target="_blank" rel="noopener">pH2O Consulting</a>; UK engagements through Scienqua.</span>
     <span>WaterPoint, AquaPoint, BioPoint and PurePoint are BreakPoint products. <a href="https://www.linkedin.com/company/breakpoint-insight/" target="_blank" rel="noopener">LinkedIn</a> · <a href="/privacy">Privacy</a></span>
   </div>
-  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.14.0 · 29 Dec 2026</span></div>
+  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.15.0 · 29 Dec 2026</span></div>
 </footer>
 <script>
 (function(){var b=document.getElementById('menu-btn'),m=document.getElementById('mobile-menu');if(!b||!m)return;
