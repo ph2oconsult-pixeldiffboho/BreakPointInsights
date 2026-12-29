@@ -38,6 +38,8 @@ Then, import the repository in Vercel (Framework preset: Other; no build command
 Every page carries `<meta name="version">` and a footer line "Site version X.Y.Z". `VERSION` holds the current number and `CHANGELOG.md` lists what changed. When you change the site: bump `VERSION`, update the version string in every `.html` (search for "Site version"), add a changelog entry, commit, push. Then check the footer of the live site to confirm the deployment.
 
 ## Editing
+Shared design (navigation, headers, type, footer) lives in `assets/site-3.css`, loaded after each page's inline styles. Assets are cached for a year, so after launch rename the file (and its link in every page) when it changes. Fonts are in `assets/fonts/` (SIL Open Font License).
+
 Each page is self-contained (CSS inline). Shared elements (nav, footer, tokens) are duplicated per page; change them in every file or keep them in sync with a search-and-replace. Design tokens are frozen; see the `:root` block at the top of each file.
 
 ## Adding an Insight

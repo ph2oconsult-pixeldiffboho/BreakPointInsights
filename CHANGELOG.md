@@ -2,6 +2,13 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 3.0.0 · 29 Dec 2026
+Whole-site redesign.
+- Shared design layer, `assets/site-3.css`, on every page: dark navigation and footer, larger type, wider layout.
+- Inner pages: navy headers carrying the breakpoint curve; larger portraits, pull quotes and case study figures.
+- Homepage: evidence classes shown as a ladder with definitions; contact form beside the contact details.
+- Fonts hosted on the site instead of Google Fonts; privacy statement updated to version 1.2 accordingly.
+
 ## 2.0.5 · 29 Dec 2026
 - Aurecon roles restored to both career histories, ending 2026.
 
