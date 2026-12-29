@@ -2,6 +2,11 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 2.0.3 · 29 Dec 2026
+- ModelPoint chart and its three headline figures removed pending corrected data.
+- Hero curve visibly labelled "schematic, not to scale".
+- Consistency: case study count, three partners rather than both principals, "Former Associate Editor" on Peter's page, ModelPoint in the footer product list, Charles Taylor in the structured data, 404 wording.
+
 ## 2.0.2 · 29 Dec 2026
 - Enquiry form connected: Web3Forms access key added.
 
