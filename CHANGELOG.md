@@ -2,6 +2,15 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 2.0.0 · 29 Dec 2026
+Homepage redesign.
+- Hero: dark, with an interactive schematic breakpoint chlorination curve (pointer, touch and keyboard; static under reduced motion).
+- The three client problems follow the hero, each linking to its engagement.
+- "Before the threshold" and "Engagements" merged; each engagement is an expandable row. The heading "Defined engagements with clear outcomes." is retired.
+- Services lead with the client's question.
+- Experience: two featured projects, eight expandable rows.
+- Partner portraits sit beside the text on phones.
+
 ## 1.15.0 · 29 Dec 2026
 Impeccable audit pass.
 - Contrast: muted text darkened (#6B7780 to #5F6C75) on every page; amber and teal text on the Capacity and quantified-risk pages now meets WCAG AA.
