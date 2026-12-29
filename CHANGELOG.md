@@ -2,6 +2,16 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 1.14.0 · 29 Dec 2026
+- Fixed: About section overflowed the viewport on phones (horizontal scroll across the whole page). The partners diagram now stacks below 600px.
+- Anchored sections no longer land under the sticky nav (`scroll-margin-top` on every page).
+- Nav highlights the section in view (scrollspy, aria-current), on the homepage.
+- Buttons answer on press (80ms scale) site-wide; respects reduced motion.
+- Enquiry form: busy state keeps full contrast and width with a spinner, success and error messages are announced and focused.
+- ModelPoint stat tiles stack on narrow phones; hero backdrop softened on phones so gridlines don't cut through the headline.
+- Preconnect to fonts.gstatic.com on every page (faster first text paint).
+- `overflow-x: clip` safety on body, every page.
+
 ## 1.7.1 · 7 Sep 2026
 - Peter Hillis portrait added (homepage card and biography page), responsive sizes, alt text.
 

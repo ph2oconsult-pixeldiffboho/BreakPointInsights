@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="1.13.3">
+<meta name="version" content="1.14.0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr Brendan Gladman | BreakPoint Insight</title>
 <meta name="description" content="Dr Brendan Gladman, Partner, Digital and Data at BreakPoint Insight: chemical engineer and data scientist with 26 years in the water sector.">
@@ -23,6 +23,7 @@
 <link rel="canonical" href="https://BREAKPOINT_DOMAIN/brendan-gladman">
 <meta name="theme-color" content="#F7F8F5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -34,6 +35,9 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
+  :root{--t-press:80ms;--t-fast:150ms;--t-base:200ms;--ease-out:cubic-bezier(.2,.8,.2,1)}
+  body{overflow-x:clip}
+  [id]{scroll-margin-top:84px}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   h1,h2,h3{margin:0;font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.08}
@@ -66,6 +70,9 @@
   @media(max-width:900px){.menu-btn{display:flex}.nav-right .btn{display:none}}
   .btn{display:inline-block;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;transition:background .15s,color .15s}
   .btn:hover{background:var(--ink);color:var(--paper)}
+  .btn{transition:background var(--t-fast) var(--ease-out),color var(--t-fast) var(--ease-out),transform var(--t-press) var(--ease-out)}
+  .btn:active{transform:scale(.97)}
+  @media(prefers-reduced-motion:reduce){.btn{transition:none}.btn:active{transform:none}}
   .btn.solid{background:var(--ink);color:var(--paper)}
   .btn.solid:hover{background:var(--teal-2);border-color:var(--teal-2)}
   @media(max-width:900px){nav ul{display:none}.brand{font-size:17px;white-space:nowrap}.nav-right .btn{padding:9px 12px;font-size:14px;white-space:nowrap}.nav-right{gap:10px}.nav-right .li{display:none}}
@@ -388,7 +395,7 @@
     <span>BreakPoint Insight · Independent water science, engineering and decision intelligence. Australian engagements are delivered through <a href="https://www.linkedin.com/company/ph2o-consulting/" target="_blank" rel="noopener">pH2O Consulting</a>; UK engagements through Scienqua.</span>
     <span><a href="/privacy">Privacy</a> · <a class="back" href="/">Back to BreakPoint Insight</a></span>
   </div>
-  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.13.3 · 9 Sep 2026</span></div>
+  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.14.0 · 29 Dec 2026</span></div>
 </footer>
 <script>
 (function(){var b=document.getElementById('menu-btn'),m=document.getElementById('mobile-menu');if(!b||!m)return;

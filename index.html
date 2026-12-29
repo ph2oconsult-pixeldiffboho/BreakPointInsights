@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="1.13.3">
+<meta name="version" content="1.14.0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BreakPoint Insight | Independent Water Science and Engineering</title>
 <meta name="description" content="Independent water science, engineering, technical assurance and decision intelligence for difficult, high-consequence infrastructure decisions.">
@@ -23,6 +23,7 @@
 <link rel="canonical" href="https://BREAKPOINT_DOMAIN/">
 <meta name="theme-color" content="#F7F8F5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -34,6 +35,9 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
+  :root{--t-press:80ms;--t-fast:150ms;--t-base:200ms;--ease-out:cubic-bezier(.2,.8,.2,1)}
+  body{overflow-x:clip}
+  [id]{scroll-margin-top:84px}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   h1,h2,h3{margin:0;font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.08}
@@ -51,6 +55,8 @@
   nav ul{list-style:none;margin:0;padding:0;display:flex;gap:30px;font-size:15px;font-weight:500}
   nav ul a{text-decoration:none;color:var(--ink-2)}
   nav ul a:hover{color:var(--ink)}
+  nav ul a{padding:6px 0;box-shadow:inset 0 -2px 0 transparent;transition:color var(--t-fast),box-shadow var(--t-fast)}
+  nav ul a[aria-current="true"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--amber)}
   .nav-right{display:flex;align-items:center;gap:18px}
   .li{color:var(--ink-2);display:inline-flex}.li svg{width:22px;height:22px}.li:hover{color:var(--teal)}
   .menu-btn{display:none;width:44px;height:44px;border:0;background:transparent;padding:10px;cursor:pointer;flex-direction:column;justify-content:center;gap:5px}
@@ -66,6 +72,9 @@
   @media(max-width:900px){.menu-btn{display:flex}.nav-right .btn{display:none}}
   .btn{display:inline-block;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;transition:background .15s,color .15s}
   .btn:hover{background:var(--ink);color:var(--paper)}
+  .btn{transition:background var(--t-fast) var(--ease-out),color var(--t-fast) var(--ease-out),transform var(--t-press) var(--ease-out)}
+  .btn:active{transform:scale(.97)}
+  @media(prefers-reduced-motion:reduce){.btn{transition:none}.btn:active{transform:none}}
   .btn.solid{background:var(--ink);color:var(--paper)}
   .btn.solid:hover{background:var(--teal-2);border-color:var(--teal-2)}
   @media(max-width:900px){nav ul{display:none}.brand{font-size:17px;white-space:nowrap}.nav-right .btn{padding:9px 12px;font-size:14px;white-space:nowrap}.nav-right{gap:10px}.nav-right .li{display:none}}
@@ -73,6 +82,7 @@
   .hero{position:relative;overflow:hidden}
   .hero .wrap{position:relative;min-height:min(78vh,700px);display:flex;flex-direction:column;justify-content:flex-end;padding-top:80px;padding-bottom:72px}
   .hero-curve{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  @media(max-width:700px){.hero-curve{opacity:.45}.hero .wrap{min-height:min(70vh,620px);padding-top:56px;padding-bottom:56px}}
   .hero h1{font-size:clamp(40px,6.4vw,88px);line-height:.97;letter-spacing:-.03em;max-width:12ch;font-variation-settings:"opsz" 96}
   .hero .lede{font-size:clamp(17px,1.5vw,20px);color:var(--ink-2);max-width:46ch;margin:28px 0 32px}
   .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
@@ -175,6 +185,7 @@
   .twin-stats span{display:block;font-size:12.5px;color:#8FA0A9;margin-top:2px}
   .twin-note{font-size:12.5px;color:#8FA0A9;margin:16px 0 0;border-top:1px solid rgba(255,255,255,.12);padding-top:12px}
   @media(max-width:860px){.twin{grid-template-columns:1fr}}
+  @media(max-width:480px){.twin-stats{grid-template-columns:1fr;gap:10px}.twin-fig{padding:18px}}
   .products{background:var(--navy);color:var(--paper)}
   .products h2{color:#fff}.products .measure{color:#B9C5C2}.products .kicker{color:#7FC3CD}
   .cycle{margin-top:64px;position:relative}
@@ -227,7 +238,13 @@
   .ix-right b{font-family:var(--body);font-weight:600;font-size:17px;line-height:1.2;color:var(--ink);display:block}
   .ix-right span{display:block;font-size:13.5px;color:var(--mute);margin-top:4px;white-space:nowrap}
   @media(max-width:860px){.intersect{justify-self:start}.ix-left{gap:40px}.ix-curves{height:120px}}
-  @media(max-width:860px){.intersect{justify-self:start}}
+  @media(max-width:600px){
+    .intersect,.intersect.three{grid-template-columns:1fr;max-width:none;gap:18px}
+    .intersect .ix-curves{display:none}
+    .intersect .ix-left{gap:16px;padding-left:16px;border-left:2px solid var(--teal)}
+    .intersect .ix-right,.intersect .ix-right span{white-space:normal}
+    .intersect .ix-right{padding-left:16px}
+  }
   /* CONTACT (dark) */
   .contact h2{max-width:18ch;color:#fff}
   .contact-card{padding:32px;border:1.5px solid rgba(255,255,255,.35);border-radius:8px;font-size:17px;color:#fff}
@@ -255,7 +272,12 @@
   .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--amber);outline-offset:1px;border-color:transparent}
   .form .btn{background:#fff;color:var(--navy);border-color:#fff}
   .form .btn:hover{background:var(--amber);border-color:var(--amber);color:var(--navy)}
-  .form .btn[disabled]{opacity:.6;cursor:wait}
+  .form .btn[aria-busy="true"]{opacity:1;cursor:progress;pointer-events:none}
+  .form .btn.is-busy::before{content:"";display:inline-block;width:12px;height:12px;margin-right:8px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;vertical-align:-1px;animation:spin .7s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media(prefers-reduced-motion:reduce){.form .btn.is-busy::before{animation:fade 1.2s ease-in-out infinite alternate}}
+  @keyframes fade{from{opacity:.35}to{opacity:1}}
+  .field input[type="checkbox"]{accent-color:var(--amber);width:18px;height:18px}
   .form .note{font-size:13px;color:#8FA0A9;margin:14px 0 0}
   .form .ok{display:none;padding:16px 18px;border:1px solid #7FC3CD;border-radius:6px;color:#fff;font-size:16px}
   .form .err{display:none;padding:12px 14px;border:1px solid var(--amber);border-radius:6px;color:#fff;font-size:15px;margin-bottom:16px}
@@ -777,8 +799,8 @@
     <form class="form" id="enquiry" action="https://api.web3forms.com/submit" method="POST" novalidate>
       <h3>Bring us the difficult question.</h3>
       <p class="sub">Tell us what you’re facing and we’ll come back to you, usually within two working days.</p>
-      <div class="err" id="form-err">Something went wrong sending the form. Please email <a href="mailto:peter.hillis@ph2oconsult.com" style="color:#fff">peter.hillis@ph2oconsult.com</a> directly.</div>
-      <div class="ok" id="form-ok">Thank you. Your enquiry has been sent and we’ll be in touch shortly.</div>
+      <div class="err" id="form-err" role="alert" tabindex="-1">Something went wrong sending the form. Please email <a href="mailto:peter.hillis@ph2oconsult.com" style="color:#fff">peter.hillis@ph2oconsult.com</a> directly.</div>
+      <div class="ok" id="form-ok" role="status">Thank you. Your enquiry has been sent and we’ll be in touch shortly.</div>
       <div id="form-fields">
         <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY">
         <input type="hidden" name="subject" value="BreakPoint Insight enquiry">
@@ -817,7 +839,7 @@
     <span>BreakPoint Insight · Independent water science, engineering and decision intelligence. Australian engagements are delivered through <a href="https://www.linkedin.com/company/ph2o-consulting/" target="_blank" rel="noopener">pH2O Consulting</a>; UK engagements through Scienqua.</span>
     <span>WaterPoint, AquaPoint, BioPoint and PurePoint are BreakPoint products. <a href="https://www.linkedin.com/company/breakpoint-insight/" target="_blank" rel="noopener">LinkedIn</a> · <a href="/privacy">Privacy</a></span>
   </div>
-  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.13.3 · 9 Sep 2026</span></div>
+  <div class="wrap" style="margin-top:10px"><span class="ver">Site version 1.14.0 · 29 Dec 2026</span></div>
 </footer>
 
 <script>
@@ -829,12 +851,12 @@
     var btn=document.getElementById('form-btn'),err=document.getElementById('form-err'),ok=document.getElementById('form-ok'),fields=document.getElementById('form-fields');
     err.style.display='none';
     if(!f.checkValidity()){ f.reportValidity(); return; }
-    btn.disabled=true; btn.textContent='Sending…';
+    var w=btn.getBoundingClientRect().width; btn.style.minWidth=w+'px'; btn.setAttribute('aria-busy','true'); btn.classList.add('is-busy'); btn.textContent='Sending…';
     var data=new FormData(f);
     fetch(f.action,{method:'POST',body:data,headers:{'Accept':'application/json'}})
       .then(function(r){return r.json();})
-      .then(function(j){ if(j.success){ fields.style.display='none'; ok.style.display='block'; } else { throw new Error(j.message||'send failed'); } })
-      .catch(function(){ err.style.display='block'; btn.disabled=false; btn.textContent='Send enquiry'; });
+      .then(function(j){ if(j.success){ fields.style.display='none'; ok.style.display='block'; ok.setAttribute('tabindex','-1'); ok.focus({preventScroll:true}); ok.scrollIntoView({block:'nearest'}); } else { throw new Error(j.message||'send failed'); } })
+      .catch(function(){ err.style.display='block'; err.focus({preventScroll:true}); btn.removeAttribute('aria-busy'); btn.classList.remove('is-busy'); btn.style.minWidth=''; btn.textContent='Send enquiry'; });
   });
 })();
 (function(){
@@ -849,6 +871,17 @@
 })();
 </script>
 <script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav ul a[href^="#"]')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){var id=a.getAttribute('href').slice(1),el=document.getElementById(id); if(el) map[id]=a;});
+  var current=null;
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ current=e.target.id; } });
+    links.forEach(function(a){ a.removeAttribute('aria-current'); });
+    if(current&&map[current]) map[current].setAttribute('aria-current','true');
+  },{rootMargin:'-40% 0px -55% 0px',threshold:0});
+  Object.keys(map).forEach(function(id){ io.observe(document.getElementById(id)); });
+})();
 (function(){var b=document.getElementById('menu-btn'),m=document.getElementById('mobile-menu');if(!b||!m)return;
 b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));b.setAttribute('aria-label',o?'Open menu':'Close menu');if(o){m.setAttribute('hidden','')}else{m.removeAttribute('hidden')}});
 m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){b.setAttribute('aria-expanded','false');m.setAttribute('hidden','')})});
