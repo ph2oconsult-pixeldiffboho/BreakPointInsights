@@ -2,6 +2,9 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 2.0.5 · 29 Dec 2026
+- Aurecon roles restored to both career histories, ending 2026.
+
 ## 2.0.4 · 29 Dec 2026
 - Clients, plants and identifying locations replaced with descriptions on every page.
 - Partner career histories shortened.
