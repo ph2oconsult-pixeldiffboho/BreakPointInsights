@@ -2,6 +2,11 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 2.0.4 · 29 Dec 2026
+- Clients, plants and identifying locations replaced with descriptions on every page.
+- Partner career histories shortened.
+- "Previous roles" becomes "other roles" where projects are described.
+
 ## 2.0.3 · 29 Dec 2026
 - ModelPoint chart and its three headline figures removed pending corrected data.
 - Hero curve visibly labelled "schematic, not to scale".
