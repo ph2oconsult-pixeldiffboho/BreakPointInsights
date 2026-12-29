@@ -12,15 +12,6 @@
       ]
     },
     {
-      "source": "/photos/(.*)",
-      "headers": [
-        {
-          "key": "x-vercel-enable-rewrite-caching",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "source": "/(.*)",
       "headers": [
         {
@@ -68,104 +59,6 @@
       "source": "/insight-pattern-to-mechanism",
       "destination": "/insights/pattern-to-mechanism",
       "permanent": true
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/photos/clarifiers-lanes-900.jpg",
-      "destination": "https://images.unsplash.com/photo-1533077162801-86490c593afb?w=900&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/clarifiers-lanes-1600.jpg",
-      "destination": "https://images.unsplash.com/photo-1533077162801-86490c593afb?w=1600&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/clarifiers-lanes-2400.jpg",
-      "destination": "https://images.unsplash.com/photo-1533077162801-86490c593afb?w=2400&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/tanks-above-900.jpg",
-      "destination": "https://images.unsplash.com/photo-1533163238111-4a7ced54f2e4?w=900&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/tanks-above-1600.jpg",
-      "destination": "https://images.unsplash.com/photo-1533163238111-4a7ced54f2e4?w=1600&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/tanks-above-2400.jpg",
-      "destination": "https://images.unsplash.com/photo-1533163238111-4a7ced54f2e4?w=2400&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/aeration-900.jpg",
-      "destination": "https://images.unsplash.com/photo-1533163598089-2136626258e9?w=900&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/aeration-1600.jpg",
-      "destination": "https://images.unsplash.com/photo-1533163598089-2136626258e9?w=1600&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/aeration-2400.jpg",
-      "destination": "https://images.unsplash.com/photo-1533163598089-2136626258e9?w=2400&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/four-tanks-900.jpg",
-      "destination": "https://images.unsplash.com/photo-1622322977885-8ee6d45ea016?w=900&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/four-tanks-1600.jpg",
-      "destination": "https://images.unsplash.com/photo-1622322977885-8ee6d45ea016?w=1600&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/four-tanks-2400.jpg",
-      "destination": "https://images.unsplash.com/photo-1622322977885-8ee6d45ea016?w=2400&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/swirl-900.jpg",
-      "destination": "https://images.unsplash.com/photo-1622322977767-2c71d1787205?w=900&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/swirl-1600.jpg",
-      "destination": "https://images.unsplash.com/photo-1622322977767-2c71d1787205?w=1600&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/swirl-2400.jpg",
-      "destination": "https://images.unsplash.com/photo-1622322977767-2c71d1787205?w=2400&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/digesters-900.jpg",
-      "destination": "https://images.unsplash.com/photo-1622322977781-76f2247964b7?w=900&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/digesters-1600.jpg",
-      "destination": "https://images.unsplash.com/photo-1622322977781-76f2247964b7?w=1600&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/digesters-2400.jpg",
-      "destination": "https://images.unsplash.com/photo-1622322977781-76f2247964b7?w=2400&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/plant-wide-900.jpg",
-      "destination": "https://images.unsplash.com/photo-1644389355109-15b26f71c36b?w=900&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/plant-wide-1600.jpg",
-      "destination": "https://images.unsplash.com/photo-1644389355109-15b26f71c36b?w=1600&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/plant-wide-2400.jpg",
-      "destination": "https://images.unsplash.com/photo-1644389355109-15b26f71c36b?w=2400&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/spillway-900.jpg",
-      "destination": "https://images.unsplash.com/photo-1705747894609-6a7d17a8cfb7?w=900&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/spillway-1600.jpg",
-      "destination": "https://images.unsplash.com/photo-1705747894609-6a7d17a8cfb7?w=1600&q=68&fm=jpg&fit=max"
-    },
-    {
-      "source": "/photos/spillway-2400.jpg",
-      "destination": "https://images.unsplash.com/photo-1705747894609-6a7d17a8cfb7?w=2400&q=68&fm=jpg&fit=max"
     }
   ]
 }
