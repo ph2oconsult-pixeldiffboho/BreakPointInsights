@@ -2,6 +2,13 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 4.1.0 · 29 Dec 2026
+UX pass (Lighthouse, Impeccable, device and keyboard tests).
+- Opening screen now says what BreakPoint does; "See how we help" skips the opening sequence, which is about a third shorter.
+- Opening text no longer collides with the curve on short laptops and small phones; static layout on very short screens and under reduced motion.
+- Contact button always visible in the top bar on phones.
+- Product names link to their own entry; optional form fields labelled; larger checkbox; heading levels complete; portraits load first on profile pages.
+
 ## 4.0.0 · 29 Dec 2026
 Short and bold.
 - Homepage rebuilt as one message per screen (`assets/home-4.css`); the opening sequence follows the breakpoint curve as the visitor scrolls. Copy cut from about 2,750 words to about 340.

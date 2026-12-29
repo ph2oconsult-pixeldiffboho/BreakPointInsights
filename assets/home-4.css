@@ -82,3 +82,19 @@ section.story,section.split,section.crew{padding:0}
 .know ol{font-size:clamp(30px,3.9vw,64px)}
 @media(min-width:801px){.tools b{font-size:min(8vw,12.2vh,128px)}.tools{min-height:calc(100vh - 64px)}}
 @media(min-width:601px){.contact .form .grid2 .field:nth-child(5){grid-column:1/-1}}
+/* 4.1: UX pass */
+.story.live{height:350vh}
+.msg{font-size:clamp(46px,min(10.4vw,16vh),176px)}
+.msg h1{font-size:.92em}
+.live .msg{visibility:visible;pointer-events:none;transition:opacity .3s,transform .5s var(--ease-out)}
+.live .msg.on{pointer-events:auto;transition:opacity .4s .08s,transform .55s var(--ease-out) .08s}
+.live .s-curve{height:36%}
+.msg .what{font:500 clamp(17px,1.45vw,22px)/1.45 var(--body);letter-spacing:0;color:#fff;margin:22px 0 0;max-width:56ch;text-wrap:pretty}
+.msg .hero-actions{margin-top:22px}.msg .btn{font:600 16px/1.3 var(--body);padding:14px 20px}
+.skip-story{position:absolute;right:var(--pad);bottom:18px;z-index:2;display:none;align-items:center;gap:8px;color:var(--fg);font-weight:600;font-size:16px;text-decoration:none;padding:12px 0}
+.skip-story svg{width:20px;height:20px}.skip-story:hover{text-decoration:underline}
+.live .skip-story{display:inline-flex}
+.live .stage[data-s="4"] .skip-story{visibility:hidden}
+@media(max-width:700px){.msg{font-size:clamp(44px,min(16vw,10.4vh),104px);padding-top:clamp(22px,4vh,44px)}.live .s-curve{height:33%;bottom:8%}.live .skip-story{left:0;right:0;justify-content:center;bottom:4px}}
+@media(prefers-reduced-motion:reduce){.live .msg,.live .msg.on{transition:none}}
+@media(max-width:380px){.msg .btn{font-size:15px;padding:13px 13px}.msg .hero-actions{gap:8px}}
