@@ -158,3 +158,9 @@ footer .wrap,footer .wrap a,footer span,footer p{color:#9AABB4}footer a:hover{co
 @media(max-width:900px){nav .nav-right .btn.solid{display:inline-block;order:-1;padding:10px 15px;font-size:15px}.nav-right .lg{display:none}.nav-right .sm{display:inline}}
 .contact .form .field input[type=checkbox]{width:22px!important;height:22px;vertical-align:-5px}
 @media(max-width:380px){nav .wrap{padding:0 14px}nav .brand{font-size:15px;gap:6px}nav .nav-right{gap:4px}nav .nav-right .btn.solid{padding:8px 11px;font-size:14px}}
+/* photo headers */
+.has-photo>img{position:absolute;right:0;top:0;width:68%;height:100%;object-fit:cover}
+.has-photo::after{left:0;top:0;width:100%;height:100%;background:linear-gradient(90deg,var(--navy) 34%,rgba(9,25,35,.86) 52%,rgba(9,25,35,.18) 86%)!important;opacity:1!important}
+.cap-note{position:absolute;z-index:1;right:18px;bottom:12px;margin:0;font-size:13px;color:#fff;background:rgba(9,25,35,.78);padding:4px 10px;border-radius:4px}
+.credits{padding:36px 0;background:var(--paper)}.credits p{margin:0;font-size:14.5px;color:var(--ink-2);max-width:86ch}
+@media(max-width:860px){.has-photo{padding-bottom:calc(56vw + 40px)!important}.has-photo>img{width:100%;top:auto;bottom:0;height:56vw}.has-photo::after{top:auto!important;height:56vw!important;bottom:0;background:linear-gradient(var(--navy),rgba(9,25,35,0) 34%)!important}}

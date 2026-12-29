@@ -2,6 +2,10 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 4.2.0 · 29 Dec 2026
+- Photography of treatment plants on the homepage and eight page headers, free Unsplash licence, credited on /about.
+- Photos are served at /photos/ through rewrites to Unsplash (`vercel.json`). Before launch, save the files into `assets/` and remove the rewrites.
+
 ## 4.1.0 · 29 Dec 2026
 UX pass (Lighthouse, Impeccable, device and keyboard tests).
 - Opening screen now says what BreakPoint does; "See how we help" skips the opening sequence, which is about a third shorter.
