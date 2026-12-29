@@ -2,6 +2,9 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 2.0.1 · 29 Dec 2026
+- "Meet the team" button in the top bar on every page (replaces the About link), in the phone menu, and in the homepage hero on phones; links to the partner profiles.
+
 ## 2.0.0 · 29 Dec 2026
 Homepage redesign.
 - Hero: dark, with an interactive schematic breakpoint chlorination curve (pointer, touch and keyboard; static under reduced motion).
