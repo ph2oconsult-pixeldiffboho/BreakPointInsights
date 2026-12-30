@@ -2,6 +2,9 @@
 
 The version shown in the site footer and in `<meta name="version">` on every page is the one Vercel is serving. Compare it with this file to see whether the live site is current.
 
+## 4.2.2 · 30 Dec 2026
+- "Cheapest" replaced with "prudent" on the homepage and /services.
+
 ## 4.2.1 · 29 Dec 2026
 - Photos stored in `assets/photos/` (WebP, four sizes); the Unsplash rewrites are removed.
 
